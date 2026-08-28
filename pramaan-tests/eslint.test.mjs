@@ -1,7 +1,7 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert';
 
-describe('eslint 10 flat config API', () => {
+describe('eslint 9 flat config API', () => {
   it('uses the installed ESLint class to lint code', async () => {
     const { ESLint } = await import('eslint');
     assert.equal(typeof ESLint, 'function');
